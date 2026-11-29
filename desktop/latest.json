@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"product\":\"astrolabe-desktop\",\"version\":\"1.0.0\",\"published\":\"2026-11-29\",\"notes\":\"- 发布 1.0.0。\",\"size\":40984576,\"sha256\":\"2f90e2dfc8e66dc16be3c50074c959657669eba54148c4f035845f18a0df0ca1\",\"urls\":[],\"page\":\"https://github.com/pvz-alpha/Astrolabe/releases/tag/v1.0.0\"}",
+  "signature": "356d8f7db866df2eb398c7074f78b8e42c312887dc2b101d70385b524922f590cc678e8206777ec4a6e5cc1a23caf3f76011a324e79910b269eaedcc1cda2f0d"
+}
