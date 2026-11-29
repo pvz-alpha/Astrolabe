@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"product\":\"astrolabe-desktop\",\"version\":\"1.1.0\",\"published\":\"2026-11-29\",\"notes\":\"- 修复反推页可选的敌人很多时，滚动条拖不动、界面卡顿的问题。\",\"size\":40983040,\"sha256\":\"fb24d7048c786b7f61d73c50769b14f76f56c1273691816a6bd91235f8f3b469\",\"urls\":[],\"page\":\"https://github.com/pvz-alpha/Astrolabe/releases/tag/v1.1.0\"}",
+  "signature": "3fcfcf95b5d5a66389da8ffa51b8d8e79ff383bc730560843b1361e04019575d23c8c6c48c25ae459b52b226b2a8cec81e0889a8f10726f40ff59515c8cd7b0f"
+}
