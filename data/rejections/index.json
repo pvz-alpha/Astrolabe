@@ -1,0 +1,61 @@
+{
+ "source": 4773910,
+ "parts": [
+  {
+   "file": "r00.bin",
+   "from": 0,
+   "to": 152,
+   "count": 155135,
+   "bytes": 535712
+  },
+  {
+   "file": "r01.bin",
+   "from": 152,
+   "to": 304,
+   "count": 156079,
+   "bytes": 670441
+  },
+  {
+   "file": "r02.bin",
+   "from": 304,
+   "to": 456,
+   "count": 155677,
+   "bytes": 668724
+  },
+  {
+   "file": "r03.bin",
+   "from": 456,
+   "to": 608,
+   "count": 155780,
+   "bytes": 669102
+  },
+  {
+   "file": "r04.bin",
+   "from": 608,
+   "to": 760,
+   "count": 155508,
+   "bytes": 668156
+  },
+  {
+   "file": "r05.bin",
+   "from": 760,
+   "to": 912,
+   "count": 156366,
+   "bytes": 671548
+  },
+  {
+   "file": "r06.bin",
+   "from": 912,
+   "to": 1064,
+   "count": 156630,
+   "bytes": 672381
+  },
+  {
+   "file": "r07.bin",
+   "from": 1064,
+   "to": 1216,
+   "count": 157202,
+   "bytes": 674723
+  }
+ ]
+}

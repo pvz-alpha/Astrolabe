@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"product\":\"astrolabe-desktop\",\"version\":\"1.1.1\",\"published\":\"2026-11-29\",\"notes\":\"- 修复所有滚动条拖不动、滚轮滚不动的问题（预测页的出怪路线、反推页的列表等）。\",\"size\":41435648,\"sha256\":\"14a724f58b4b85ee8b98cc9a1ba821e64fdd964c412a3f31cd0d2b843a9ae807\",\"urls\":[],\"page\":\"https://github.com/pvz-alpha/Astrolabe/releases/tag/v1.1.1\"}",
+  "signature": "d323dd842a2cf6219b3bfd5fab2db5f63053c3b76ca96f8a41bce458b64b7b6ea26dfc5c5bbda5bbf017f817e1cf4727451f8a6876c989cbabdbe965a58a2d07"
+}
